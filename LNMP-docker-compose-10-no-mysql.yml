@@ -1,3 +1,7 @@
+# 去掉注释然后执行
+# cd /home/web
+# 只更新 nginx：
+# docker compose up -d nginx
 
 services:
   nginx:
