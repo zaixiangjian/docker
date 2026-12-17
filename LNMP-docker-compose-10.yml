@@ -18,6 +18,7 @@ services:
       - ./nginx.conf:/etc/nginx/nginx.conf
       - ./conf.d:/etc/nginx/conf.d
       - ./certs:/etc/nginx/certs
+      - ./letsencrypt:/var/www/letsencrypt
       - ./html:/var/www/html
       - ./log/nginx:/var/log/nginx
     tmpfs:
